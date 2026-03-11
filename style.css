@@ -1,0 +1,60 @@
+/* Remover margins*/
+
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+ /* fundo agora com um tom de azul marinho bem escuro para parecer app de musica*/
+ body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background: #42d3f0; 
+ }
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+.container .card{
+    position: relative;
+    width: 320px;
+    height: 440px;
+}
+/*sobras ajustadas para um brilho sutil*/
+    .container .card{ 
+        position: relative;
+        width: 320px;
+        height: 440px;
+        box-shadow: inset 5px 5px 5px rgba(0, 0, 0, 0, 0.4), inset -5px -5px 15px rgba(255, 255, 255, 0.05) 5px 5px 15px rgba(0, 0, 0, 0, 0.5);
+        border-radius: 15px;
+        margin: 30px;
+    }
+    .container .card .box{
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        right: 20px;
+        bottom: 20px;
+        background: #6a7bff;/*fundo interno um pouco mais claro que o body*/
+        border: 1px solid #42d3f0;
+        border-radius: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s;
+    }
+    .container .card:houver .box{
+        transform: translate(-50px);
+        background-color: linear-gradien(45deg, #000000, #810606);
+        box-shadow: 0 15px 35px rgb(2, 28, 130);
+    }
+
+
+
